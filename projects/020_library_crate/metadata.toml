@@ -1,0 +1,10 @@
+id = "020"
+title = "Library Crate"
+level = "intermediate"
+phase = "idiomatic-rust"
+package = "p020_library_crate"
+concepts = ["public API", "docs", "doc tests", "API guidelines"]
+required_constructs = ["documentation", "newtype"]
+forbidden_constructs = ["unsafe", "unwrap", "panic"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p020_library_crate --all-targets -- -D warnings", "cargo test -p p020_library_crate"]

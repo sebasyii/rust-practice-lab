@@ -1,0 +1,10 @@
+id = "013"
+title = "Mini Grep"
+level = "beginner"
+phase = "small-tools"
+package = "p013_mini_grep"
+concepts = ["string search", "files", "case sensitivity", "borrowing"]
+required_constructs = ["&str", "Result"]
+forbidden_constructs = ["unsafe", "unwrap", "panic"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p013_mini_grep --all-targets -- -D warnings", "cargo test -p p013_mini_grep"]

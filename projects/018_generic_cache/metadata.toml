@@ -1,0 +1,10 @@
+id = "018"
+title = "Generic Cache"
+level = "intermediate"
+phase = "idiomatic-rust"
+package = "p018_generic_cache"
+concepts = ["generics", "HashMap", "API design"]
+required_constructs = ["generics", "HashMap"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p018_generic_cache --all-targets -- -D warnings", "cargo test -p p018_generic_cache"]

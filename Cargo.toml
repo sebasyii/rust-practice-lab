@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "projects/001_variables_and_functions",
+    "projects/002_if_and_match",
+    "projects/003_fizzbuzz_match",
+    "projects/004_string_lengths",
+    "projects/005_option_basics",
+    "projects/006_result_parser",
+    "projects/007_enum_command",
+    "projects/008_struct_methods",
+    "projects/009_vec_filtering",
+    "projects/010_hashmap_inventory",
+    "projects/011_cli_calculator",
+    "projects/012_todo_list_file",
+    "projects/013_mini_grep",
+    "projects/014_csv_summary",
+    "projects/015_json_config_loader",
+    "projects/016_iterator_report",
+    "projects/017_trait_formatter",
+    "projects/018_generic_cache",
+    "projects/019_error_types",
+    "projects/020_library_crate",
+    "projects/021_http_status_checker",
+    "projects/022_async_basics",
+    "projects/023_tokio_tasks_channels",
+    "projects/024_tcp_echo_server",
+    "projects/025_async_chat_server",
+    "projects/026_graceful_shutdown",
+    "projects/027_libp2p_ping_discovery",
+    "projects/028_p2p_kv_gossip",
+    "projects/029_toy_blockchain_core",
+    "projects/030_toy_blockchain_network",
+    "xtask",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+publish = false

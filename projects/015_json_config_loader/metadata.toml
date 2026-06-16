@@ -1,0 +1,10 @@
+id = "015"
+title = "JSON Config Loader"
+level = "intermediate"
+phase = "small-tools"
+package = "p015_json_config_loader"
+concepts = ["serde", "serde_json", "validation", "configuration"]
+required_constructs = ["Deserialize", "Result"]
+forbidden_constructs = ["unsafe", "unwrap", "panic"]
+allowed_dependencies = ["serde", "serde_json"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p015_json_config_loader --all-targets -- -D warnings", "cargo test -p p015_json_config_loader"]

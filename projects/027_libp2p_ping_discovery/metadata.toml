@@ -1,0 +1,10 @@
+id = "027"
+title = "libp2p Ping Discovery"
+level = "advanced"
+phase = "p2p-blockchain"
+package = "p027_libp2p_ping_discovery"
+concepts = ["libp2p", "peer identity", "swarm basics", "discovery"]
+required_constructs = ["libp2p identity", "PeerId"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = ["libp2p"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p027_libp2p_ping_discovery --all-targets -- -D warnings", "cargo test -p p027_libp2p_ping_discovery"]

@@ -1,0 +1,10 @@
+id = "011"
+title = "CLI Calculator"
+level = "beginner"
+phase = "small-tools"
+package = "p011_cli_calculator"
+concepts = ["command-line args", "parsing", "errors"]
+required_constructs = ["Result", "match", "binary crate"]
+forbidden_constructs = ["unsafe", "unwrap", "panic"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p011_cli_calculator --all-targets -- -D warnings", "cargo test -p p011_cli_calculator"]

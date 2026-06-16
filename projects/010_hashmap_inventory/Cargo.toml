@@ -1,0 +1,8 @@
+[package]
+        name = "p010_hashmap_inventory"
+        version = "0.1.0"
+        edition = "2021"
+        publish = false
+
+
+[dependencies]

@@ -1,0 +1,10 @@
+id = "024"
+title = "TCP Echo Server"
+level = "intermediate"
+phase = "async-rust"
+package = "p024_tcp_echo_server"
+concepts = ["Tokio TCP", "connection handling", "io copy"]
+required_constructs = ["TcpListener", "TcpStream", "tokio::select"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = ["tokio"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p024_tcp_echo_server --all-targets -- -D warnings", "cargo test -p p024_tcp_echo_server"]

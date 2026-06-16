@@ -1,0 +1,8 @@
+[package]
+        name = "p016_iterator_report"
+        version = "0.1.0"
+        edition = "2021"
+        publish = false
+
+
+[dependencies]

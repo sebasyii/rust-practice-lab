@@ -1,0 +1,10 @@
+id = "026"
+title = "Graceful Shutdown"
+level = "intermediate"
+phase = "async-rust"
+package = "p026_graceful_shutdown"
+concepts = ["cancellation", "shutdown signals", "task supervision"]
+required_constructs = ["tokio::select", "oneshot"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = ["tokio"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p026_graceful_shutdown --all-targets -- -D warnings", "cargo test -p p026_graceful_shutdown"]

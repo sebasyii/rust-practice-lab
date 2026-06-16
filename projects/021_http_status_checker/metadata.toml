@@ -1,0 +1,10 @@
+id = "021"
+title = "HTTP Status Checker"
+level = "intermediate"
+phase = "idiomatic-rust"
+package = "p021_http_status_checker"
+concepts = ["reqwest", "external errors", "clean CLI output"]
+required_constructs = ["Result", "external crate"]
+forbidden_constructs = ["unsafe", "unwrap", "panic"]
+allowed_dependencies = ["reqwest"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p021_http_status_checker --all-targets -- -D warnings", "cargo test -p p021_http_status_checker"]

@@ -1,0 +1,9 @@
+[package]
+        name = "p024_tcp_echo_server"
+        version = "0.1.0"
+        edition = "2021"
+        publish = false
+
+
+[dependencies]
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt-multi-thread", "sync"] }

@@ -1,0 +1,9 @@
+[package]
+        name = "p028_p2p_kv_gossip"
+        version = "0.1.0"
+        edition = "2021"
+        publish = false
+
+
+[dependencies]
+libp2p = "0.56"

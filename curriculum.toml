@@ -1,0 +1,301 @@
+project_count = 30
+
+[[projects]]
+id = "001"
+slug = "variables_and_functions"
+title = "Variables and Functions"
+package = "p001_variables_and_functions"
+dir = "projects/001_variables_and_functions"
+phase = "core-rust"
+level = "beginner"
+concepts = ["functions", "let", "mut", "integer types", "return values"]
+
+[[projects]]
+id = "002"
+slug = "if_and_match"
+title = "If and Match"
+package = "p002_if_and_match"
+dir = "projects/002_if_and_match"
+phase = "core-rust"
+level = "beginner"
+concepts = ["if", "else", "match", "Option", "classification"]
+
+[[projects]]
+id = "003"
+slug = "fizzbuzz_match"
+title = "FizzBuzz with Match"
+package = "p003_fizzbuzz_match"
+dir = "projects/003_fizzbuzz_match"
+phase = "core-rust"
+level = "beginner"
+concepts = ["tuple matching", "String", "ranges", "branching"]
+
+[[projects]]
+id = "004"
+slug = "string_lengths"
+title = "String Lengths"
+package = "p004_string_lengths"
+dir = "projects/004_string_lengths"
+phase = "core-rust"
+level = "beginner"
+concepts = ["String", "&str", "borrowing", "lifetimes", "cloning"]
+
+[[projects]]
+id = "005"
+slug = "option_basics"
+title = "Option Basics"
+package = "p005_option_basics"
+dir = "projects/005_option_basics"
+phase = "core-rust"
+level = "beginner"
+concepts = ["Option", "Some", "None", "safe fallback"]
+
+[[projects]]
+id = "006"
+slug = "result_parser"
+title = "Result Parser"
+package = "p006_result_parser"
+dir = "projects/006_result_parser"
+phase = "core-rust"
+level = "beginner"
+concepts = ["Result", "parsing", "recoverable errors", "Display"]
+
+[[projects]]
+id = "007"
+slug = "enum_command"
+title = "Enum Command"
+package = "p007_enum_command"
+dir = "projects/007_enum_command"
+phase = "core-rust"
+level = "beginner"
+concepts = ["enums", "command modeling", "match", "state changes"]
+
+[[projects]]
+id = "008"
+slug = "struct_methods"
+title = "Struct Methods"
+package = "p008_struct_methods"
+dir = "projects/008_struct_methods"
+phase = "core-rust"
+level = "beginner"
+concepts = ["structs", "methods", "constructors", "invariants"]
+
+[[projects]]
+id = "009"
+slug = "vec_filtering"
+title = "Vec Filtering"
+package = "p009_vec_filtering"
+dir = "projects/009_vec_filtering"
+phase = "small-tools"
+level = "beginner"
+concepts = ["Vec", "loops", "iterators", "filtering"]
+
+[[projects]]
+id = "010"
+slug = "hashmap_inventory"
+title = "HashMap Inventory"
+package = "p010_hashmap_inventory"
+dir = "projects/010_hashmap_inventory"
+phase = "small-tools"
+level = "beginner"
+concepts = ["HashMap", "counting", "ownership in collections"]
+
+[[projects]]
+id = "011"
+slug = "cli_calculator"
+title = "CLI Calculator"
+package = "p011_cli_calculator"
+dir = "projects/011_cli_calculator"
+phase = "small-tools"
+level = "beginner"
+concepts = ["command-line args", "parsing", "errors"]
+
+[[projects]]
+id = "012"
+slug = "todo_list_file"
+title = "Todo List File"
+package = "p012_todo_list_file"
+dir = "projects/012_todo_list_file"
+phase = "small-tools"
+level = "beginner"
+concepts = ["file read/write", "persistence", "io::Result"]
+
+[[projects]]
+id = "013"
+slug = "mini_grep"
+title = "Mini Grep"
+package = "p013_mini_grep"
+dir = "projects/013_mini_grep"
+phase = "small-tools"
+level = "beginner"
+concepts = ["string search", "files", "case sensitivity", "borrowing"]
+
+[[projects]]
+id = "014"
+slug = "csv_summary"
+title = "CSV Summary"
+package = "p014_csv_summary"
+dir = "projects/014_csv_summary"
+phase = "small-tools"
+level = "intermediate"
+concepts = ["csv", "serde", "simple stats", "external crates"]
+
+[[projects]]
+id = "015"
+slug = "json_config_loader"
+title = "JSON Config Loader"
+package = "p015_json_config_loader"
+dir = "projects/015_json_config_loader"
+phase = "small-tools"
+level = "intermediate"
+concepts = ["serde", "serde_json", "validation", "configuration"]
+
+[[projects]]
+id = "016"
+slug = "iterator_report"
+title = "Iterator Report"
+package = "p016_iterator_report"
+dir = "projects/016_iterator_report"
+phase = "idiomatic-rust"
+level = "intermediate"
+concepts = ["iterator chains", "readability", "aggregation"]
+
+[[projects]]
+id = "017"
+slug = "trait_formatter"
+title = "Trait Formatter"
+package = "p017_trait_formatter"
+dir = "projects/017_trait_formatter"
+phase = "idiomatic-rust"
+level = "intermediate"
+concepts = ["traits", "trait bounds", "polymorphism"]
+
+[[projects]]
+id = "018"
+slug = "generic_cache"
+title = "Generic Cache"
+package = "p018_generic_cache"
+dir = "projects/018_generic_cache"
+phase = "idiomatic-rust"
+level = "intermediate"
+concepts = ["generics", "HashMap", "API design"]
+
+[[projects]]
+id = "019"
+slug = "error_types"
+title = "Error Types"
+package = "p019_error_types"
+dir = "projects/019_error_types"
+phase = "idiomatic-rust"
+level = "intermediate"
+concepts = ["thiserror", "custom errors", "propagation"]
+
+[[projects]]
+id = "020"
+slug = "library_crate"
+title = "Library Crate"
+package = "p020_library_crate"
+dir = "projects/020_library_crate"
+phase = "idiomatic-rust"
+level = "intermediate"
+concepts = ["public API", "docs", "doc tests", "API guidelines"]
+
+[[projects]]
+id = "021"
+slug = "http_status_checker"
+title = "HTTP Status Checker"
+package = "p021_http_status_checker"
+dir = "projects/021_http_status_checker"
+phase = "idiomatic-rust"
+level = "intermediate"
+concepts = ["reqwest", "external errors", "clean CLI output"]
+
+[[projects]]
+id = "022"
+slug = "async_basics"
+title = "Async Basics"
+package = "p022_async_basics"
+dir = "projects/022_async_basics"
+phase = "async-rust"
+level = "intermediate"
+concepts = ["async functions", ".await", "timers", "Tokio"]
+
+[[projects]]
+id = "023"
+slug = "tokio_tasks_channels"
+title = "Tokio Tasks and Channels"
+package = "p023_tokio_tasks_channels"
+dir = "projects/023_tokio_tasks_channels"
+phase = "async-rust"
+level = "intermediate"
+concepts = ["Tokio tasks", "mpsc", "worker coordination"]
+
+[[projects]]
+id = "024"
+slug = "tcp_echo_server"
+title = "TCP Echo Server"
+package = "p024_tcp_echo_server"
+dir = "projects/024_tcp_echo_server"
+phase = "async-rust"
+level = "intermediate"
+concepts = ["Tokio TCP", "connection handling", "io copy"]
+
+[[projects]]
+id = "025"
+slug = "async_chat_server"
+title = "Async Chat Server"
+package = "p025_async_chat_server"
+dir = "projects/025_async_chat_server"
+phase = "async-rust"
+level = "intermediate"
+concepts = ["broadcast channels", "multiple clients", "message fanout"]
+
+[[projects]]
+id = "026"
+slug = "graceful_shutdown"
+title = "Graceful Shutdown"
+package = "p026_graceful_shutdown"
+dir = "projects/026_graceful_shutdown"
+phase = "async-rust"
+level = "intermediate"
+concepts = ["cancellation", "shutdown signals", "task supervision"]
+
+[[projects]]
+id = "027"
+slug = "libp2p_ping_discovery"
+title = "libp2p Ping Discovery"
+package = "p027_libp2p_ping_discovery"
+dir = "projects/027_libp2p_ping_discovery"
+phase = "p2p-blockchain"
+level = "advanced"
+concepts = ["libp2p", "peer identity", "swarm basics", "discovery"]
+
+[[projects]]
+id = "028"
+slug = "p2p_kv_gossip"
+title = "P2P KV Gossip"
+package = "p028_p2p_kv_gossip"
+dir = "projects/028_p2p_kv_gossip"
+phase = "p2p-blockchain"
+level = "advanced"
+concepts = ["gossip", "distributed key-value", "conflict resolution"]
+
+[[projects]]
+id = "029"
+slug = "toy_blockchain_core"
+title = "Toy Blockchain Core"
+package = "p029_toy_blockchain_core"
+dir = "projects/029_toy_blockchain_core"
+phase = "p2p-blockchain"
+level = "advanced"
+concepts = ["blocks", "hashes", "transactions", "validation", "chain selection"]
+
+[[projects]]
+id = "030"
+slug = "toy_blockchain_network"
+title = "Toy Blockchain Network"
+package = "p030_toy_blockchain_network"
+dir = "projects/030_toy_blockchain_network"
+phase = "p2p-blockchain"
+level = "advanced"
+concepts = ["P2P sync", "mempool gossip", "toy consensus simulation"]

@@ -1,0 +1,10 @@
+id = "030"
+title = "Toy Blockchain Network"
+level = "advanced"
+phase = "p2p-blockchain"
+package = "p030_toy_blockchain_network"
+concepts = ["P2P sync", "mempool gossip", "toy consensus simulation"]
+required_constructs = ["message enum", "chain validation"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = ["p029_toy_blockchain_core"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p030_toy_blockchain_network --all-targets -- -D warnings", "cargo test -p p030_toy_blockchain_network"]

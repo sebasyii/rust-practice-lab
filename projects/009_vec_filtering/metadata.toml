@@ -1,0 +1,10 @@
+id = "009"
+title = "Vec Filtering"
+level = "beginner"
+phase = "small-tools"
+package = "p009_vec_filtering"
+concepts = ["Vec", "loops", "iterators", "filtering"]
+required_constructs = ["Vec", "iterator"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p009_vec_filtering --all-targets -- -D warnings", "cargo test -p p009_vec_filtering"]

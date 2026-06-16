@@ -1,0 +1,10 @@
+id = "022"
+title = "Async Basics"
+level = "intermediate"
+phase = "async-rust"
+package = "p022_async_basics"
+concepts = ["async functions", ".await", "timers", "Tokio"]
+required_constructs = ["async", "await", "tokio::time"]
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = ["tokio"]
+expected_commands = ["cargo fmt --check", "cargo clippy -p p022_async_basics --all-targets -- -D warnings", "cargo test -p p022_async_basics"]

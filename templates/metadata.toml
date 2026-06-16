@@ -1,0 +1,9 @@
+id = "{{id}}"
+title = "{{title}}"
+level = "{{level}}"
+phase = "{{phase}}"
+concepts = []
+required_constructs = []
+forbidden_constructs = ["unsafe", "unwrap"]
+allowed_dependencies = []
+expected_commands = []

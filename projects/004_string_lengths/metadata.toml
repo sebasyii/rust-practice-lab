@@ -1,0 +1,10 @@
+id = "004"
+title = "String Lengths"
+level = "beginner"
+phase = "core-rust"
+package = "p004_string_lengths"
+concepts = ["String", "&str", "borrowing", "lifetimes", "cloning"]
+required_constructs = ["&str", "borrowing"]
+forbidden_constructs = ["unsafe", "unwrap", "unnecessary clone"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p004_string_lengths --all-targets -- -D warnings", "cargo test -p p004_string_lengths"]

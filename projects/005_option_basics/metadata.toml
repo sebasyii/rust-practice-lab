@@ -1,0 +1,10 @@
+id = "005"
+title = "Option Basics"
+level = "beginner"
+phase = "core-rust"
+package = "p005_option_basics"
+concepts = ["Option", "Some", "None", "safe fallback"]
+required_constructs = ["Option", "match"]
+forbidden_constructs = ["unsafe", "unwrap", "expect"]
+allowed_dependencies = []
+expected_commands = ["cargo fmt --check", "cargo clippy -p p005_option_basics --all-targets -- -D warnings", "cargo test -p p005_option_basics"]

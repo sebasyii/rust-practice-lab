@@ -1,0 +1,9 @@
+[package]
+        name = "p027_libp2p_ping_discovery"
+        version = "0.1.0"
+        edition = "2021"
+        publish = false
+
+
+[dependencies]
+libp2p = "0.56"
